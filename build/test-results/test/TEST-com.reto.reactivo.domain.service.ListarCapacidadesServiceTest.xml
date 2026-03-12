@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Tests para ListarCapacidadesService" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-12T01:55:18" hostname="JUAN-ROZO.local" time="0.009">
+  <properties/>
+  <testcase name="Error: El repositorio falla" classname="com.reto.reactivo.domain.service.ListarCapacidadesServiceTest" time="0.003"/>
+  <testcase name="Éxito: Listar capacidades devuelve resultados" classname="com.reto.reactivo.domain.service.ListarCapacidadesServiceTest" time="0.003"/>
+  <testcase name="Éxito: Listar capacidades vacío" classname="com.reto.reactivo.domain.service.ListarCapacidadesServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Tests para CrearCapacidadService" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-03-12T01:55:17" hostname="JUAN-ROZO.local" time="0.54">
+  <properties/>
+  <testcase name="Éxito: Crear capacidad con exactamente 3 tecnologías válidas" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.528"/>
+  <testcase name="Error: No todas las tecnologías existen" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.003"/>
+  <testcase name="Error: El client falla (excepción propagada)" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.001"/>
+  <testcase name="Error: Menos de 3 tecnologías" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.001"/>
+  <testcase name="Éxito: Crear capacidad con 5 tecnologías válidas" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.004"/>
+  <testcase name="Error: Más de 20 tecnologías" classname="com.reto.reactivo.domain.service.CrearCapacidadServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
